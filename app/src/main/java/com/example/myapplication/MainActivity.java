@@ -23,9 +23,9 @@ public class MainActivity extends AppCompatActivity {
         Button btnPronosticoActual = findViewById(R.id.btnPronosticoActual);
         Button btnListadoCiudades = findViewById(R.id.btnListadoCiudades);
 
-        tvBienvenida.setText(Constants.TEXTO_BIENVENIDA);
-        btnPronosticoActual.setText(Constants.BTN_PRONOSTICO_ACTUAL);
-        btnListadoCiudades.setText(Constants.BTN_LISTADO_CIUDADES);
+        tvBienvenida.setText(R.string.bienvenida_a_la_aplicacion_del_clima);
+        btnPronosticoActual.setText(R.string.pronostico_actual);
+        btnListadoCiudades.setText(R.string.listado_de_ciudades);
 
         // Navegación a la lista de ciudades
         btnListadoCiudades.setOnClickListener(v -> {

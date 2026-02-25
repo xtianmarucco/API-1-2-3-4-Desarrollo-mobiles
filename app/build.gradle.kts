@@ -1,16 +1,5 @@
-
-import java.util.Properties
-import java.io.FileInputStream
-
 plugins {
     alias(libs.plugins.android.application)
-}
-
-// Lee el API key desde local.properties
-val localProperties = Properties()
-val localPropertiesFile = rootProject.file("local.properties")
-if (localPropertiesFile.exists()) {
-    localProperties.load(FileInputStream(localPropertiesFile))
 }
 
 android {
@@ -25,10 +14,6 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-
-        // Expone el API key como un campo en la clase BuildConfig
-        val apiKey = localProperties.getProperty("OPEN_WEATHER_API_KEY") ?: ""
-        buildConfigField("String", "OPEN_WEATHER_API_KEY", "\"${apiKey}\"")
     }
 
     buildTypes {

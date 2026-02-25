@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="bienvenida_a_la_aplicacion_del_clima">Bienvenido a la Aplicación del Clima</string>
+    <string name="pronostico_actual">Pronóstico Actual</string>
+    <string name="listado_de_ciudades">Listado de Ciudades</string>
 </resources>
